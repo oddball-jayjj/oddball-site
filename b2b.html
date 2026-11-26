@@ -242,8 +242,8 @@ const CONFIG = {
   PHONE: "010-4680-6804",
   SUPABASE_URL: "https://gtmpahrfruujzwaddulf.supabase.co",
   SUPABASE_KEY: "sb_publishable_ZIW91D3Fq6EbM8YTYenYVw_kQHWRrkZ",   // 공개용 키 (기록 추가만 가능)
-  /* 네이버 검색광고 전환 추적 공통 ID. 비즈채널 등록 후 발급받은 값을 넣으면 켜집니다. 비어 있으면 동작하지 않습니다. */
-  NAVER_WA: ""
+  /* 네이버공통키(검색광고 > 도구 > 프리미엄 로그 분석 > 서비스 사용 현황, 예 "s_xxxx"). 넣으면 방문·신청 전환이 켜집니다. 비어 있으면 동작하지 않습니다. */
+  NAVER_WA: "s_14ae3b6c04e40"
 };
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -273,14 +273,15 @@ const AD = (()=>{
 track("b2b_landing_view",{page:"b2b",ref:(document.referrer||"").slice(0,200),...AD});
 document.querySelectorAll("[data-cta]").forEach(el=>el.addEventListener("click",()=>track("b2b_cta",{where:el.dataset.cta,...AD})));
 
-/* 네이버 전환 추적 (NAVER_WA 값이 있을 때만) */
+/* 네이버 전환 추적 (NAVER_WA 값이 있을 때만). 공식 가이드 naver.github.io/conversion-tracking 의 wcs.trans 방식.
+   공통: wa 설정 → inflow(이 사이트 호스트) → wcs_do()(방문). 신청 완료 시 wcs.trans({type:"lead"}). */
 let naverReady=false;
 if(CONFIG.NAVER_WA){
   const s=document.createElement("script"); s.src="https://wcs.naver.net/wcslog.js";
-  s.onload=()=>{ try{ window.wcs_add=window.wcs_add||{}; wcs_add["wa"]=CONFIG.NAVER_WA; window._nasa=window._nasa||{}; if(window.wcs){ wcs.inflow(); wcs_do(_nasa); naverReady=true; } }catch(e){} };
+  s.onload=()=>{ try{ window.wcs_add=window.wcs_add||{}; wcs_add["wa"]=CONFIG.NAVER_WA; if(window.wcs){ wcs.inflow(location.hostname); wcs_do(); naverReady=true; } }catch(e){} };
   document.head.appendChild(s);
 }
-function naverConversion(){ try{ if(naverReady && window.wcs){ window._nasa={}; _nasa["cnv"]=wcs.cnv("4","1"); wcs_do(_nasa); } }catch(e){} }
+function naverConversion(){ try{ if(naverReady && window.wcs){ wcs.trans({type: new URLSearchParams(location.search).has("conv_test") ? "test_lead" : "lead"}); } }catch(e){} }
 
 /* 하단 고정 버튼: 양식이 보이면 숨김 */
 if("IntersectionObserver" in window){
