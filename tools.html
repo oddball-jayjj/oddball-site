@@ -73,6 +73,43 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .doc h3{text-align:center;font-size:24px;letter-spacing:.4em;margin:0 0 18px}
 .doc table td,.doc table th{border:1px solid #999;padding:6px 8px;color:#000}
 .doc th{background:#f2f2f2}
+.qforms{display:flex;flex-wrap:wrap;gap:6px}.btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.qwrap{overflow-x:auto}
+.qd{background:#fff;color:#000;border:1px solid var(--line);padding:32px 30px;max-width:820px;min-width:720px;font-size:13px;line-height:1.45;font-family:"Malgun Gothic","Apple SD Gothic Neo",var(--sans);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.qd table{border-collapse:collapse;width:100%}
+.qd td,.qd th{border:1px solid #000;padding:5px 7px;color:#000;font-size:13px;vertical-align:middle;white-space:normal;text-align:left}
+.qd .c,.qd th{text-align:center}.qd .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.qd .b{font-weight:700}
+.qd .k{text-align:center;white-space:nowrap}.qd .ceo{position:relative}
+.qd .stamp{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:46px;height:46px;object-fit:contain;mix-blend-mode:multiply}
+.qd td.w{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.qd td.w span{float:left}
+.qd .qt{text-align:center;font-size:30px;letter-spacing:.5em;padding-left:.5em;margin:0 0 24px;font-weight:800}
+.odb .qtop{display:grid;grid-template-columns:38% 1fr;gap:5%;align-items:start}
+.odb .qto{text-align:center;padding-top:6px}.odb .qto p{margin:8px 0;font-size:15px}.odb .qto p.sm{font-size:13px}
+.odb .qcl{font-size:20px;border-bottom:1px solid #000;padding-bottom:4px;margin-bottom:28px}
+.odb .qsup{border:2px solid #000}.odb .qsup td{border:1px dotted #666;height:36px}
+.odb .qsup td.v{border-right:1px solid #000;width:30px;text-align:center;line-height:1.2}.odb .qsup .k{width:64px}.odb .qsup .sm{font-size:11px}
+.odb .qsum{display:flex;gap:28px;align-items:baseline;margin:26px 0 8px;padding:0 40px;font-size:15px}.odb .qsum b{font-size:16px}.odb .qsum .r{margin-left:auto}
+.odb .qit{border:2px solid #000}.odb .qit th{font-size:14px;height:34px}.odb .qit td{height:30px}.odb .qit td.nm{font-weight:700;text-align:center}
+.odb .qit tr.tot td{border-top:2px solid #000;font-size:15px}.odb .qit tr.tot td:first-child{background:#ececec;text-align:center;font-weight:800;letter-spacing:.4em}
+.odb .qterm{border:2px solid #000;border-top:0}.odb .qterm th{letter-spacing:.6em;font-size:14px}.odb .qterm td{padding:7px 10px}
+.odb .qfoot{border:2px solid #000;border-top:0;padding:8px 10px}.odb .qfoot p{margin:3px 0}
+.std .qmeta{display:flex;justify-content:space-between;margin-bottom:6px}
+.std .qtwo{display:grid;grid-template-columns:40% 1fr;gap:10px;align-items:start}
+.std .qbox th{background:#f0f0f0}.std .qbox .k{background:#fafafa;width:64px}.std .qbox td{height:30px}
+.std .qintro{margin:14px 0 6px}
+.std .qamt th{background:#f0f0f0;width:130px}.std .qamt td{font-size:15px}
+.std .qit{margin-top:8px}.std .qit th{background:#f0f0f0}.std .qit td{height:28px}.std .qit tr.tot td{background:#f7f7f7;font-weight:700}
+.std .qnote{border:1px solid #000;margin-top:8px;padding:8px 10px;min-height:56px}.std .qnote b{display:block;margin-bottom:4px}.std .qnote p{margin:2px 0}
+.smp{border-top:6px solid #1C1915!important}
+.smp .sh{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding-bottom:18px;border-bottom:1px solid #000}
+.smp h3{font-size:30px;margin:0;letter-spacing:.1em}.smp .en{font-size:12px;letter-spacing:.3em;color:#555}
+.smp .sfrom{text-align:right;font-size:12.5px}.smp .sfrom b{font-size:16px}
+.smp .stamp{position:static;transform:none;width:42px;height:42px;vertical-align:middle;margin-left:6px}
+.smp .sto{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;padding:16px 0}.smp .sto small{display:block;color:#666;font-size:11px}.smp .sto b{font-size:16px}
+.smp .qit td,.smp .qit th{border:0;border-bottom:1px solid #ddd;padding:8px 6px}.smp .qit th{border-bottom:2px solid #000;font-size:12px}
+.smp .stot{margin-left:auto;width:280px;margin-top:12px}.smp .stot div{display:flex;justify-content:space-between;padding:5px 0}
+.smp .stot .g{border-top:2px solid #000;margin-top:4px;padding-top:8px;font-size:18px}
+.smp .snote{margin-top:22px;background:#f6f6f6;padding:12px 14px;font-size:12.5px}.smp .snote p{margin:2px 0}
 .guide{background:var(--surface);border:1px solid var(--ink);margin-bottom:16px}
 .guide summary{cursor:pointer;list-style:none;padding:12px 16px;font-weight:700;display:flex;justify-content:space-between;gap:10px}
 .guide summary::-webkit-details-marker{display:none}
@@ -82,7 +119,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .guide li::before{content:counter(g);grid-row:span 2;width:24px;height:24px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:14px}
 .guide li b{font-size:14px}.guide li span{font-size:13px;color:var(--muted)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;font-size:14px;z-index:20}
-@media print{body{background:#fff}.bar,.noprint,.lead,.eyebrow,h1{display:none!important}main{padding:0}.panel{border:0;padding:0;margin:0}.printarea{display:block!important}.doc{border:0;max-width:none}
+@media print{body{background:#fff}.bar,.noprint,.lead,.eyebrow,h1{display:none!important}main{padding:0}.panel{border:0;padding:0;margin:0}.printarea{display:block!important}.doc{border:0;max-width:none}.side{display:block!important}.qwrap{overflow:visible}.qd{border:0;padding:0;min-width:0;max-width:none}
  body.p-label .lbl{page-break-after:always;margin:0 auto}}
 </style>
 </head>
@@ -98,11 +135,12 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
   <div id="view"></div>
 </main>
 <input type="file" id="importFile" accept=".json,application/json" hidden>
+<input type="file" id="stampFile" accept="image/*" hidden>
 <script>
 "use strict";
 /* ===== 저장 (이 컴퓨터 브라우저에만) ===== */
 const KEY="oddball-tools-v1";
-const blank=()=>({materials:[],recipes:[],quotes:[],company:{name:"",ceo:"",bizno:"",address:"",tel:"",foodType:"기타가공품(가열하여 섭취하는 식품)",storage:"-18도 이하 냉동보관(해동후 재냉동금지)",shelf:"제조일로부터 270일"},v:1});
+const blank=()=>({materials:[],recipes:[],quotes:[],company:{name:"",ceo:"",bizno:"",address:"",tel:"",bizType:"",bizItem:"",manager:"",stamp:"",foodType:"기타가공품(가열하여 섭취하는 식품)",storage:"-18도 이하 냉동보관(해동후 재냉동금지)",shelf:"제조일로부터 270일"},v:1});
 let D;
 try{D=JSON.parse(localStorage.getItem(KEY))||blank();}catch(e){D=blank();}
 D=Object.assign(blank(),D);D.company=Object.assign(blank().company,D.company);
@@ -145,7 +183,7 @@ const NUT=["열량(kcal)","지방(g)","나트륨(mg)","탄수화물(g)","단백�
 
 /* ===== 화면 ===== */
 const TABS=[["recipe","레시피 원가계산"],["scale","배합 계산기"],["label","표시라벨·영양정보"],["quote","견적서"],["orders","주문 엑셀"],["materials","재료 관리"],["data","저장·백업"]];
-const LEADS={recipe:"재료와 사용량만 넣으면 1개당 원가와 마진 기준 판매가가 바로 나와요.",scale:"레시피를 원하는 생산량에 맞춰 재료량을 자동으로 바꿔 드려요.",label:"재료별 영양정보만 넣어 두면 레시피로 100g당 영양정보·원재료명·알레르기를 계산해 라벨로 인쇄해요.",quote:"품목과 단가를 넣으면 공급가·부가세가 자동 계산된 견적서를 인쇄하거나 PDF로 저장해요.",orders:"스마트스토어 주문 엑셀을 붙여넣기만 하면 오늘 만들 양·포장 목록·롯데택배 접수·발송처리 파일이 자동으로 만들어지는 엑셀이에요.",materials:"자주 쓰는 재료의 구매 단가와 영양정보를 등록해 두세요. 모든 도구가 이 재료를 같이 써요.",data:"모든 데이터는 이 컴퓨터의 브라우저에만 저장돼요. 다른 컴퓨터로 옮기거나 지켜 두려면 백업 파일을 받아 두세요."};
+const LEADS={recipe:"재료와 사용량만 넣으면 1개당 원가와 마진 기준 판매가가 바로 나와요.",scale:"레시피를 원하는 생산량에 맞춰 재료량을 자동으로 바꿔 드려요.",label:"재료별 영양정보만 넣어 두면 레시피로 100g당 영양정보·원재료명·알레르기를 계산해 라벨로 인쇄해요.",quote:"양식을 고르고 품목·수량·단가만 넣으면 합계·부가세·한글 금액·견적번호가 자동으로 채워져요. 인쇄, PDF, 엑셀로 바로 받을 수 있어요.",orders:"스마트스토어 주문 엑셀을 붙여넣기만 하면 오늘 만들 양·포장 목록·롯데택배 접수·발송처리 파일이 자동으로 만들어지는 엑셀이에요.",materials:"자주 쓰는 재료의 구매 단가와 영양정보를 등록해 두세요. 모든 도구가 이 재료를 같이 써요.",data:"모든 데이터는 이 컴퓨터의 브라우저에만 저장돼요. 다른 컴퓨터로 옮기거나 지켜 두려면 백업 파일을 받아 두세요."};
 let tab=(location.hash.slice(1)||"recipe");if(!TABS.some(t=>t[0]===tab))tab="recipe";
 const sel={recipe:null,scale:null,label:null,quote:null,materials:null};
 function nav(){ $("#nav").innerHTML=TABS.map(([k,t])=>`<button data-tab="${k}" ${k===tab?'aria-current="page"':""}>${t}</button>`).join("");}
@@ -154,7 +192,7 @@ const GUIDE={
 recipe:[["재료부터 등록","'재료 관리' 탭에서 재료 이름·단위·구매 가격·구매 수량을 넣어요. 예) 버터 4.5kg 72,000원 → 단위 kg, 가격 72000, 수량 4.5. '예시 재료 넣기'로 연습해 볼 수 있어요."],["레시피 만들기","'+ 레시피 추가' → 이름과 '생산 개수'(이 배합으로 몇 개 나오는지)를 넣어요."],["재료 줄 채우기","재료를 고르고 사용량을 g(개 단위 재료는 개수)으로 넣어요. 금액과 비중 막대가 바로 계산돼요. 목록에 없는 재료는 '+ 새 재료 바로 만들기'."],["비용·마진 넣기","인건비·기타 비용은 배치(한 번 만들 때) 기준, 포장비는 1개 기준이에요. 목표 마진율을 넣으면 권장 판매가가 나와요."],["결과 보기","아래 칸에서 1개당 원가·1개 무게·권장 판매가를 확인해요. 권장 판매가 = 1개당 원가 ÷ (1 − 마진율), 부가세 별도."]],
 scale:[["레시피 고르기","원가계산에서 만든 레시피를 골라요."],["기준 정하기","'개수 × 1개 무게'(예: 40개 × 45g), '총 반죽량'(예: 5,000g), '배수'(예: 2.5배) 중 편한 걸 골라요."],["필요량 확인","재료별 필요량·비율(%)·재료비가 바로 바뀌어요. 비율은 반죽 전체에서 그 재료가 차지하는 무게 비율이에요."],["작업지시서 인쇄","'작업지시서 인쇄'를 누르면 표만 깔끔하게 인쇄돼요. 굽기 손실이 있으면 개수를 조금 넉넉히 잡으세요."]],
 label:[["재료 영양정보 넣기","'재료 관리'에서 재료마다 100g당 영양정보 10칸을 제품 포장지 표대로 옮겨 적어요. 알레르기·원산지·라벨 표기명도 넣을 수 있어요."],["업소 정보 넣기","'저장·백업' 탭에서 업소명·소재지·연락처·식품유형·보관방법·소비기한을 한 번만 넣어요."],["레시피 고르기","라벨 탭에서 레시피를 고르면 100g당 영양정보, 많이 들어간 순서의 원재료명, 알레르기가 자동으로 채워져요."],["내용량·제조일자","내용량은 레시피 1개 무게로 자동 입력되고, 바꿀 수 있어요. 제조일자는 '별도표기일까지'나 날짜를 적어요."],["인쇄","인쇄 매수를 넣고 '라벨 인쇄'. 100×80mm 라벨지 기준이에요. 영양정보가 빠진 재료가 있으면 빨간 글씨로 알려 드려요. 표시 의무 사항은 최종으로 꼭 확인해 주세요."]],
-quote:[["업소 정보 확인","'저장·백업'에 상호·대표자·사업자번호·주소·연락처를 넣어 두면 견적서 오른쪽 위에 자동으로 들어가요."],["새 견적서","'+ 새 견적서' → 거래처·견적일·유효기간, 단가가 부가세 별도인지 포함인지 골라요."],["품목 넣기","품목·규격·수량·단가를 넣어요. 품목 이름을 레시피 이름과 같게 쓰고 '레시피 권장가로 단가 채우기'를 누르면 원가계산 권장가가 들어가요."],["인쇄 / PDF","'인쇄 / PDF 저장' → 인쇄 창에서 대상을 'PDF로 저장'으로 바꾸면 파일로 보낼 수 있어요. '복사'로 비슷한 견적을 빠르게 만들어요."]],
+quote:[["업소 정보 한 번만","'저장·백업'에 상호·대표자·사업자번호·주소·업태·종목·연락처와 도장 이미지를 넣어 두면 모든 견적서 공급자 칸에 자동으로 들어가요."],["양식 고르기","오드볼 양식(상품견적서) · 표준 견적서(공급가액·세액 분리) · 간단 견적서 중 골라요. 같은 내용으로 양식만 바꿔 볼 수 있어요."],["새 견적서","'+ 새 견적서' → 견적번호·견적일·유효기간(30일)이 자동으로 채워져요. 거래처와 단가 기준(부가세 별도/포함)만 골라요."],["품목 넣기","품목·규격·수량·단가를 넣어요. 예전 견적서에 쓴 품목 이름을 넣으면 규격·단가가 자동으로 채워지고, 레시피 이름과 같으면 '레시피 권장가로 단가 채우기'도 돼요."],["보내기","'인쇄 / PDF 저장'(인쇄 창에서 'PDF로 저장') 또는 '엑셀로 받기'. '복사'로 비슷한 견적을 빠르게 만들어요."]],
 orders:[["엑셀 받기","아래 '엑셀 파일 받기'로 내려받아요. 처음 한 번만 '고정정보입력' 시트에서 택배사·품목명·운임을 바꿔요."],["옵션 관리코드","스마트스토어 › 상품 수정 › 옵션 › 관리코드에 제품명,맛,중량,수량 형식으로 넣어요. (예: 르뱅,플레인,85,6)"],["주문 붙여넣기","스마트스토어 주문 조회에서 엑셀을 받아 '스마트스토어 정보 복붙' 시트 A2에 붙여넣어요. 다운로드 전 조회 항목은 초기화해 주세요."],["생산·포장","'제품생산용' 시트에서 종류별 총량을 보고 생산, '택배포장용'으로 포장 전 검토해요."],["송장·발송","'롯데택배 타입A' 시트를 일괄접수에 올리고, 송장번호를 '발송처리' 시트에 넣어 스토어 일괄 발송해요. 빨간 칸은 합포장이니 한 줄만 남겨요."]],
 materials:[["단가 넣는 법","구매한 그대로 적어요. 가격 ÷ 수량으로 1kg(1개)당 단가가 계산돼요. 레시피에는 g으로 넣으면 자동 환산돼요."],["개 단위 재료","티백·달걀처럼 개수로 쓰는 재료는 단위 '개'로 두고 1개 무게(g)를 적으면 라벨 계산에 반영돼요."],["영양정보","100g 기준 10칸. 포장지 표가 1회 제공량 기준이면 100g으로 환산해 적어요."]],
 data:[["자동 저장","입력하는 순간 이 컴퓨터 브라우저에 저장돼요. 서버로 보내지 않아요."],["백업","'백업 파일 받기'로 .json 파일을 받아 두세요. 다른 컴퓨터에서는 '백업 파일 불러오기'로 그대로 옮겨져요."],["주의","브라우저의 사이트 데이터를 지우거나 시크릿 창에서 쓰면 저장이 남지 않아요."]]};
@@ -253,25 +291,109 @@ V.label=()=>{const r=pick(D.recipes,"label");if(!r)return `<div class="empty">�
   <div class="printarea" id="lblArea">${card}</div></div>`;};
 after.label=()=>{};
 /* --- 견적서 --- */
-V.quote=()=>{const q=pick(D.quotes,"quote");
+V.quote=()=>{const q=pick(D.quotes,"quote");if(q&&q.terms==null)q.terms=q.notes||"";
  return `<div class="side"><div class="noprint"><div class="row" style="margin-bottom:8px"><button class="btn p" data-act="addQ">+ 새 견적서</button></div>${listHtml(D.quotes,"quote",x=>x.date||"")}</div><div>${q?quoteEditor(q):`<div class="empty">새 견적서를 만들어 주세요.</div>`}</div></div>`;};
-function quoteTotals(q){const sup=(q.items||[]).reduce((a,i)=>a+num(i.qty)*num(i.price),0);const vat=q.vatIn?Math.round(sup-sup/1.1):Math.round(sup*0.1);return q.vatIn?{sup:sup-vat,vat,total:sup}:{sup,vat,total:sup+vat};}
-function quoteEditor(q){const t=quoteTotals(q);const C=D.company;
- const doc=`<div class="doc printarea"><h3>견 적 서</h3><table style="margin-bottom:14px"><tr><td style="width:50%;vertical-align:top"><b style="font-size:17px">${esc(q.client||"")}</b> 귀하<br>견적일: ${esc(q.date)}<br>유효기간: ${esc(q.valid||"")}<br><br>아래와 같이 견적합니다.</td>
- <td style="vertical-align:top;font-size:13px">상호: ${esc(C.name)}<br>대표: ${esc(C.ceo)}<br>사업자번호: ${esc(C.bizno)}<br>주소: ${esc(C.address)}<br>연락처: ${esc(C.tel)}</td></tr></table>
- <p style="font-size:16px;margin:0 0 10px"><b>합계금액: ${won(t.total)}원</b> (부가세 포함)</p>
- <table><thead><tr><th>품목</th><th>규격</th><th class="n">수량</th><th class="n">단가</th><th class="n">금액</th></tr></thead><tbody>
- ${(q.items||[]).map(i=>`<tr><td>${esc(i.name)}</td><td>${esc(i.spec)}</td><td class="n">${fmt(num(i.qty),2)}</td><td class="n">${won(num(i.price))}</td><td class="n">${won(num(i.qty)*num(i.price))}</td></tr>`).join("")}
- <tr><td colspan="4" class="n">공급가액</td><td class="n">${won(t.sup)}</td></tr><tr><td colspan="4" class="n">부가세</td><td class="n">${won(t.vat)}</td></tr><tr><td colspan="4" class="n"><b>합계</b></td><td class="n"><b>${won(t.total)}</b></td></tr></tbody></table>
- ${q.notes?`<p style="white-space:pre-line;margin-top:14px;font-size:13px">${esc(q.notes)}</p>`:""}</div>`;
- return `<div class="panel noprint"><div class="fg"><label class="f">거래처<input data-q="client" value="${esc(q.client)}"></label><label class="f">견적일<input type="date" data-q="date" value="${esc(q.date)}"></label><label class="f">유효기간<input data-q="valid" value="${esc(q.valid)}" placeholder="견적일로부터 30일"></label>
+const QFORMS=[["odb","오드볼 양식 (상품견적서)"],["std","표준 견적서 (공급가액·세액)"],["simple","간단 견적서"]];
+const localISO=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const addDays=(s,n)=>{const d=new Date(s+"T00:00");d.setDate(d.getDate()+n);return localISO(d);};
+const kdate=s=>{if(!s)return "";const [y,m,d]=String(s).split("-");return `${+y}년 ${+m}월 ${+d}일`;};
+const validText=q=>q.validDate?kdate(q.validDate)+"까지":(q.valid||"");
+const nextNo=ds=>{const p=ds.replace(/-/g,"");return p+"-"+String(D.quotes.filter(x=>(x.no||"").startsWith(p)).length+1).padStart(2,"0");};
+function korWon(n){n=Math.round(Math.abs(n));if(!n)return "영";const K=["","일","이","삼","사","오","육","칠","팔","구"],U=["천","백","십",""],B=["","만","억","조","경"];let s="",i=0;
+ while(n>0){const g=n%10000;if(g){let t="";[Math.floor(g/1000),Math.floor(g/100)%10,Math.floor(g/10)%10,g%10].forEach((x,j)=>{if(x)t+=(x===1&&j<3?"":K[x])+U[j];});s=t+B[i]+s;}n=Math.floor(n/10000);i++;}return s;}
+function qRows(q){return (q.items||[]).filter(i=>String(i.name||"").trim()||num(i.price)).map(i=>{const amt=Math.round(num(i.qty)*num(i.price));const sup=q.vatIn?Math.round(amt/1.1):amt;return {...i,amt,sup,tax:q.vatIn?amt-sup:Math.round(amt*0.1)};});}
+function quoteTotals(q){const R=qRows(q);const sup=R.reduce((a,r)=>a+r.sup,0),vat=R.reduce((a,r)=>a+r.tax,0);return {R,sup,vat,total:sup+vat,lines:R.reduce((a,r)=>a+r.amt,0)};}
+const qTerms=q=>String(q.terms||"").split("\n").map(s=>s.trim().replace(/^[*·\-]\s*/,"")).filter(Boolean);
+const qFoot=q=>[`부가세 ${q.vatIn?"포함":"별도"} 가격입니다.`].concat(validText(q)?[`본 견적서의 유효기간은 ${validText(q)}입니다.`]:[]);
+const stampImg=C=>C.stamp?`<img class="stamp" src="${esc(C.stamp)}" alt="">`:"";
+const qtyTxt=v=>fmt(num(v),2);
+function formOdb(q,t,C){const R=t.R,pad=Math.max(0,15-R.length),T=qTerms(q);
+ return `<div class="qd odb printarea"><h3 class="qt">상 품 견 적 서</h3>
+ <div class="qtop"><div class="qto"><div class="qcl"><b>${esc(q.client)}</b> &nbsp;귀하</div><p>${kdate(q.date)}</p>${validText(q)?`<p class="sm">유효기간: ${esc(validText(q))}</p>`:""}<p>아래와 같이 견적합니다.</p></div>
+ <table class="qsup"><tr><td rowspan="5" class="v">공<br><br>급<br><br>자</td><td class="k">사업자<br>등록번호</td><td colspan="3" class="c">${esc(C.bizno)}</td></tr>
+ <tr><td class="k">상호</td><td class="c">${esc(C.name)}</td><td class="k">대표자</td><td class="c ceo">${esc(C.ceo)}${stampImg(C)}</td></tr>
+ <tr><td class="k">사업장<br>소재지</td><td colspan="3" class="c">${esc(C.address)}</td></tr>
+ <tr><td class="k">업태</td><td class="c">${esc(C.bizType)}</td><td class="k">업종</td><td class="c sm">${esc(C.bizItem)}</td></tr>
+ <tr><td class="k">담당자</td><td class="c">${esc(C.manager||C.ceo)}</td><td class="k">연락처</td><td class="c">${esc(C.tel)}</td></tr></table></div>
+ <div class="qsum"><span>합계금액</span><b>${korWon(t.lines)} 원</b><span class="r">( ₩ &nbsp;<b>${won(t.lines)}</b> )</span></div>
+ <table class="qit"><colgroup><col style="width:31%"><col style="width:11%"><col style="width:8%"><col style="width:12%"><col><col style="width:13%"></colgroup>
+ <thead><tr><th>품목</th><th>규격</th><th>수량</th><th>단가</th><th>총액</th><th>비고</th></tr></thead><tbody>
+ ${R.map(r=>`<tr><td class="nm">${esc(r.name)}</td><td class="c">${esc(r.spec)}</td><td class="c b">${qtyTxt(r.qty)}</td><td class="n b">${won(num(r.price))}</td><td class="w"><span>₩</span>${won(r.amt)}</td><td>${esc(r.note)}</td></tr>`).join("")}
+ ${`<tr><td></td><td></td><td></td><td></td><td class="w"><span>₩</span>-</td><td></td></tr>`.repeat(pad)}
+ <tr class="tot"><td colspan="4">합 계</td><td class="w"><span>₩</span><b>${won(t.lines)}</b></td><td></td></tr></tbody></table>
+ ${T.length?`<table class="qterm"><tr><th>특 이 사 항</th></tr>${T.map(s=>`<tr><td>* ${esc(s)}</td></tr>`).join("")}</table>`:""}
+ <div class="qfoot">${qFoot(q).map(s=>`<p>* ${esc(s)}</p>`).join("")}</div></div>`;}
+function formStd(q,t,C){const R=t.R,pad=Math.max(0,10-R.length),T=qTerms(q);
+ return `<div class="qd std printarea"><h3 class="qt">견 적 서</h3>
+ <div class="qmeta"><span>견적번호: ${esc(q.no)}</span><span>견적일자: ${kdate(q.date)}</span></div>
+ <div class="qtwo"><table class="qbox"><tr><th colspan="2">공급받는자</th></tr><tr><td class="k">상호</td><td><b>${esc(q.client)}</b> 귀하</td></tr><tr><td class="k">담당자</td><td>${esc(q.clientManager)}</td></tr><tr><td class="k">연락처</td><td>${esc(q.clientTel)}</td></tr><tr><td class="k">유효기간</td><td>${esc(validText(q))}</td></tr></table>
+ <table class="qbox"><tr><th colspan="4">공급자</th></tr><tr><td class="k">등록번호</td><td colspan="3">${esc(C.bizno)}</td></tr><tr><td class="k">상호</td><td>${esc(C.name)}</td><td class="k">성명</td><td class="ceo">${esc(C.ceo)}${stampImg(C)}</td></tr><tr><td class="k">주소</td><td colspan="3">${esc(C.address)}</td></tr><tr><td class="k">업태</td><td>${esc(C.bizType)}</td><td class="k">종목</td><td>${esc(C.bizItem)}</td></tr><tr><td class="k">연락처</td><td colspan="3">${esc(C.tel)}${C.manager?` (담당 ${esc(C.manager)})`:""}</td></tr></table></div>
+ <p class="qintro">아래와 같이 견적합니다.</p>
+ <table class="qamt"><tr><th>합계금액<br><small>(공급가액+세액)</small></th><td>일금 <b>${korWon(t.total)}</b> 원정</td><td class="n"><b>₩ ${won(t.total)}</b></td></tr></table>
+ <table class="qit"><thead><tr><th style="width:5%">No</th><th>품목</th><th style="width:11%">규격</th><th style="width:7%">수량</th><th style="width:11%">단가</th><th style="width:13%">공급가액</th><th style="width:11%">세액</th><th style="width:11%">비고</th></tr></thead><tbody>
+ ${R.map((r,i)=>`<tr><td class="c">${i+1}</td><td>${esc(r.name)}</td><td class="c">${esc(r.spec)}</td><td class="n">${qtyTxt(r.qty)}</td><td class="n">${won(q.vatIn?num(r.price)/1.1:num(r.price))}</td><td class="n">${won(r.sup)}</td><td class="n">${won(r.tax)}</td><td>${esc(r.note)}</td></tr>`).join("")}
+ ${`<tr>${"<td></td>".repeat(8)}</tr>`.repeat(pad)}
+ <tr class="tot"><td colspan="5" class="c">합 계</td><td class="n">${won(t.sup)}</td><td class="n">${won(t.vat)}</td><td></td></tr></tbody></table>
+ <div class="qnote"><b>비고</b>${T.map(s=>`<p>· ${esc(s)}</p>`).join("")}${qFoot(q).map(s=>`<p>· ${esc(s)}</p>`).join("")}</div></div>`;}
+function formSimple(q,t,C){const T=qTerms(q);
+ return `<div class="qd smp printarea"><div class="sh"><div><h3>견적서</h3><span class="en">QUOTATION</span></div>
+ <div class="sfrom"><b>${esc(C.name)}</b>${stampImg(C)}<br>대표 ${esc(C.ceo)}${C.bizno?` · 사업자번호 ${esc(C.bizno)}`:""}<br>${esc(C.address)}<br>${esc(C.tel)}${C.manager?` · 담당 ${esc(C.manager)}`:""}</div></div>
+ <div class="sto"><div><small>받는 분</small><b>${esc(q.client)} 귀하</b>${q.clientManager||q.clientTel?`<br>${esc([q.clientManager,q.clientTel].filter(Boolean).join(" · "))}`:""}</div><div><small>견적일</small>${kdate(q.date)}</div><div><small>유효기간</small>${esc(validText(q))}</div><div><small>견적번호</small>${esc(q.no)}</div></div>
+ <table class="qit"><thead><tr><th style="width:6%">No</th><th style="text-align:left">품목</th><th style="width:13%">규격</th><th class="n" style="width:9%">수량</th><th class="n" style="width:14%">단가</th><th class="n" style="width:16%">금액</th></tr></thead><tbody>
+ ${t.R.map((r,i)=>`<tr><td class="c">${i+1}</td><td>${esc(r.name)}${r.note?` <small style="color:#666">(${esc(r.note)})</small>`:""}</td><td class="c">${esc(r.spec)}</td><td class="n">${qtyTxt(r.qty)}</td><td class="n">${won(num(r.price))}</td><td class="n">${won(r.amt)}</td></tr>`).join("")}</tbody></table>
+ <div class="stot"><div><span>공급가액</span><b>${won(t.sup)}원</b></div><div><span>부가세</span><b>${won(t.vat)}원</b></div><div class="g"><span>합계</span><b>₩ ${won(t.total)}</b></div></div>
+ <div class="snote">${T.map(s=>`<p>· ${esc(s)}</p>`).join("")}${qFoot(q).map(s=>`<p>· ${esc(s)}</p>`).join("")}</div></div>`;}
+function pastItem(name,exceptId){const n=String(name||"").trim();if(!n)return null;for(const x of D.quotes){if(x.id===exceptId)continue;const it=(x.items||[]).find(i=>String(i.name||"").trim()===n&&num(i.price));if(it)return it;}return null;}
+function quoteEditor(q){const t=quoteTotals(q);const C=D.company;const F=q.form||"odb";
+ const doc=F==="std"?formStd(q,t,C):F==="simple"?formSimple(q,t,C):formOdb(q,t,C);
+ const names=[...new Set(D.quotes.flatMap(x=>(x.items||[]).map(i=>String(i.name||"").trim())).concat(D.recipes.map(r=>r.name)).filter(Boolean))];
+ return `<div class="panel noprint"><div class="qforms">${QFORMS.map(([k,v])=>`<button class="btn s${k===F?" on":""}" data-act="qform" data-f="${k}">${v}</button>`).join("")}</div>
+ ${!C.name||!C.bizno?`<p class="warn">내 업소 정보(상호·사업자번호 등)가 비어 있어요. <a href="#data" data-tab="data">저장·백업 탭</a>에서 한 번만 넣으면 모든 견적서에 자동으로 들어가요.</p>`:""}
+ <div class="fg" style="margin-top:12px"><label class="f">거래처(받는 분)<input data-q="client" value="${esc(q.client)}"></label><label class="f">거래처 담당자<input data-q="clientManager" value="${esc(q.clientManager)}" placeholder="선택"></label><label class="f">거래처 연락처<input data-q="clientTel" value="${esc(q.clientTel)}" placeholder="선택"></label>
+ <label class="f">견적일<input type="date" data-q="date" value="${esc(q.date)}"></label><label class="f">유효기간(까지)<input type="date" data-q="validDate" value="${esc(q.validDate)}"></label><label class="f">견적번호<input data-q="no" value="${esc(q.no)}"></label>
  <label class="f">단가 기준<select data-q="vatIn"><option value="" ${q.vatIn?"":"selected"}>부가세 별도</option><option value="1" ${q.vatIn?"selected":""}>부가세 포함</option></select></label></div>
- <div class="tbl" style="margin-top:12px"><table><thead><tr><th>품목</th><th>규격</th><th class="n">수량</th><th class="n">단가</th><th></th></tr></thead><tbody>
- ${(q.items||[]).map((i,n)=>`<tr><td><input data-qi="name" data-i="${n}" value="${esc(i.name)}" list="recNames"></td><td style="width:120px"><input data-qi="spec" data-i="${n}" value="${esc(i.spec)}"></td><td style="width:80px"><input data-qi="qty" data-i="${n}" inputmode="decimal" value="${esc(i.qty)}" style="text-align:right"></td><td style="width:110px"><input data-qi="price" data-i="${n}" inputmode="decimal" value="${esc(i.price)}" style="text-align:right"></td><td><button class="btn s x" data-act="delQi" data-i="${n}">삭제</button></td></tr>`).join("")}
- </tbody></table><datalist id="recNames">${D.recipes.map(r=>`<option value="${esc(r.name)}">`).join("")}</datalist></div>
+ <div class="tbl" style="margin-top:12px"><table><thead><tr><th>품목</th><th>규격</th><th class="n">수량</th><th class="n">단가</th><th>비고</th><th class="n">금액</th><th></th></tr></thead><tbody>
+ ${(q.items||[]).map((i,n)=>`<tr><td><input data-qi="name" data-i="${n}" value="${esc(i.name)}" list="qNames"></td><td style="width:110px"><input data-qi="spec" data-i="${n}" value="${esc(i.spec)}"></td><td style="width:70px"><input data-qi="qty" data-i="${n}" inputmode="decimal" value="${esc(i.qty)}" style="text-align:right"></td><td style="width:105px"><input data-qi="price" data-i="${n}" inputmode="decimal" value="${esc(i.price)}" style="text-align:right"></td><td style="width:100px"><input data-qi="note" data-i="${n}" value="${esc(i.note)}"></td><td class="n">${won(num(i.qty)*num(i.price))}</td><td><button class="btn s x" data-act="delQi" data-i="${n}">삭제</button></td></tr>`).join("")}
+ </tbody></table><datalist id="qNames">${names.map(v=>`<option value="${esc(v)}">`).join("")}</datalist></div>
  <div class="row" style="margin-top:10px"><button class="btn s" data-act="addQi">+ 품목 추가</button><button class="btn s" data-act="fillPrice">레시피 권장가로 단가 채우기</button></div>
- <label class="f" style="margin-top:12px">비고<textarea data-q="notes" rows="3">${esc(q.notes)}</textarea></label></div>
- ${doc}<div class="row noprint" style="margin-top:12px"><button class="btn p" onclick="print()">인쇄 / PDF 저장</button><button class="btn" data-act="dupQ">복사</button><button class="btn x" data-act="delQ">삭제</button></div>`;}
+ <div class="kpi" style="margin-top:12px"><div><span>공급가액</span><b>${won(t.sup)}원</b></div><div><span>부가세</span><b>${won(t.vat)}원</b></div><div><span>합계</span><b>${won(t.total)}원</b></div></div>
+ <label class="f" style="margin-top:12px">특이사항 (한 줄에 하나씩 · 다음 새 견적서에도 그대로 이어져요)<textarea data-q="terms" rows="4" placeholder="예) 50만 원 이상 무료배송&#10;단가 인상 시 별도 안내">${esc(q.terms)}</textarea></label></div>
+ <div class="qwrap">${doc}</div><div class="row noprint" style="margin-top:12px"><button class="btn p" onclick="print()">인쇄 / PDF 저장</button><button class="btn" data-act="xlsxQ">엑셀로 받기</button><button class="btn" data-act="dupQ">복사</button><button class="btn x" data-act="delQ">삭제</button></div>`;}
+function dl(blob,name){const u=URL.createObjectURL(blob);const x=document.createElement("a");x.href=u;x.download=name;document.body.appendChild(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);}
+let xlP;const loadXL=()=>xlP||(xlP=new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js";s.onload=ok;s.onerror=()=>{xlP=null;no();};document.head.appendChild(s);}));
+async function xlsxQuote(q){toast("엑셀 만드는 중…");try{await loadXL();}catch(e){alert("엑셀 도구를 불러오지 못했어요. 인터넷 연결을 확인해 주세요.");return;}
+ const C=D.company,t=quoteTotals(q),F=q.form||"odb";
+ const COLS=F==="std"?[["No",5],["품목",26],["규격",11],["수량",7],["단가",11],["공급가액",13],["세액",11],["비고",12]]:F==="simple"?[["No",5],["품목",30],["규격",12],["수량",8],["단가",12],["금액",16]]:[["품목",30],["규격",12],["수량",8],["단가",12],["총액",18],["비고",14]];
+ const N=COLS.length,L=N-4;const wb=new ExcelJS.Workbook();
+ const ws=wb.addWorksheet("견적서",{pageSetup:{paperSize:9,orientation:"portrait",fitToPage:true,fitToWidth:1,fitToHeight:0,horizontalCentered:true,margins:{left:.4,right:.4,top:.5,bottom:.5,header:.2,footer:.2}},views:[{showGridLines:false}]});
+ ws.columns=COLS.map(c=>({width:c[1]}));
+ const th={style:"thin",color:{argb:"FF000000"}},box={top:th,left:th,bottom:th,right:th};
+ const cell=(r,c,v,o={})=>{const x=ws.getCell(r,c);x.value=v;x.font={name:"맑은 고딕",size:10,...(o.font||{})};x.alignment={vertical:"middle",horizontal:o.h||"left",wrapText:true};if(o.border)x.border=box;if(o.fill)x.fill={type:"pattern",pattern:"solid",fgColor:{argb:o.fill}};if(o.fmt)x.numFmt=o.fmt;return x;};
+ const area=(r1,c1,r2,c2,v,o={})=>{if(r1!==r2||c1!==c2)ws.mergeCells(r1,c1,r2,c2);cell(r1,c1,v,o);if(o.border)for(let r=r1;r<=r2;r++)for(let c=c1;c<=c2;c++)ws.getCell(r,c).border=box;};
+ const G="FFF2F2F2";
+ area(1,1,1,N,F==="odb"?"상 품 견 적 서":F==="simple"?"견적서  QUOTATION":"견 적 서",{h:"center",font:{size:20,bold:true}});ws.getRow(1).height=42;
+ let r=3;
+ const left=[[`${q.client||""}  귀하`,{size:14,bold:true}],[`견적일: ${kdate(q.date)}`],[validText(q)?`유효기간: ${validText(q)}`:""],[q.no?`견적번호: ${q.no}`:""],[q.clientManager||q.clientTel?`담당: ${[q.clientManager,q.clientTel].filter(Boolean).join(" · ")}`:""],["아래와 같이 견적합니다."]];
+ const sup=[["사업자등록번호",C.bizno],["상호",C.name],["대표자",C.ceo],["사업장 소재지",C.address],["업태 / 종목",[C.bizType,C.bizItem].filter(Boolean).join(" / ")],["담당 / 연락처",[C.manager||C.ceo,C.tel].filter(Boolean).join(" / ")]];
+ sup.forEach((s,i)=>{const rr=r+i;ws.getRow(rr).height=26;area(rr,1,rr,L,left[i][0],{font:left[i][1]});cell(rr,L+1,s[0],{h:"center",border:true,fill:G,font:{size:9}});area(rr,L+2,rr,N,s[1]||"",{border:true});});
+ if(C.stamp){try{const id=wb.addImage({base64:C.stamp,extension:"png"});ws.addImage(id,{tl:{col:N-0.85,row:r+1.05},ext:{width:38,height:38}});}catch(e){}}
+ r+=sup.length+1;
+ const total=F==="odb"?t.lines:t.total;ws.getRow(r).height=30;
+ area(r,1,r,2,F==="std"?"합계금액 (공급가액+세액)":"합계금액",{h:"center",border:true,fill:G,font:{bold:true}});
+ area(r,3,r,N-2,`일금 ${korWon(total)} 원정`,{h:"center",border:true,font:{bold:true,size:12}});
+ area(r,N-1,r,N,total,{h:"right",border:true,fmt:'"₩"#,##0',font:{bold:true,size:12}});
+ r+=2;COLS.forEach((c,i)=>cell(r,i+1,c[0],{h:"center",border:true,fill:G,font:{bold:true}}));ws.getRow(r).height=24;r++;
+ const rows=t.R.slice();const pad=F==="odb"?15:F==="std"?10:0;while(rows.length<pad)rows.push(null);
+ rows.forEach((x,i)=>{const vals=!x?COLS.map(()=>null):F==="std"?[i+1,x.name,x.spec,num(x.qty),Math.round(q.vatIn?num(x.price)/1.1:num(x.price)),x.sup,x.tax,x.note||""]:F==="simple"?[i+1,x.name,x.spec,num(x.qty),num(x.price),x.amt]:[x.name,x.spec,num(x.qty),num(x.price),x.amt,x.note||""];
+  vals.forEach((v,j)=>{const h=COLS[j][0],isN=["수량","단가","공급가액","세액","금액","총액"].includes(h);cell(r,j+1,v,{h:h==="No"||h==="규격"?"center":isN?"right":(F==="odb"&&h==="품목"?"center":"left"),border:true,fmt:isN?(h==="총액"?'"₩"#,##0':h==="수량"&&!Number.isInteger(v)?"#,##0.00":"#,##0"):undefined,font:F==="odb"&&(h==="품목"||h==="수량"||h==="단가")&&x?{bold:true}:{}});});ws.getRow(r).height=22;r++;});
+ if(F==="std"){area(r,1,r,5,"합 계",{h:"center",border:true,fill:G,font:{bold:true}});cell(r,6,t.sup,{h:"right",border:true,fmt:"#,##0",font:{bold:true}});cell(r,7,t.vat,{h:"right",border:true,fmt:"#,##0",font:{bold:true}});cell(r,8,"",{border:true});r++;}
+ else if(F==="simple"){[["공급가액",t.sup],["부가세",t.vat],["합계",t.total]].forEach(([k,v])=>{area(r,4,r,5,k,{h:"center",border:true,fill:G,font:{bold:k==="합계"}});cell(r,6,v,{h:"right",border:true,fmt:'"₩"#,##0',font:{bold:k==="합계"}});r++;});}
+ else{area(r,1,r,4,"합      계",{h:"center",border:true,fill:"FFECECEC",font:{bold:true,size:12}});cell(r,5,t.lines,{h:"right",border:true,fmt:'"₩"#,##0',font:{bold:true}});cell(r,6,"",{border:true});ws.getRow(r).height=26;r++;}
+ r++;const T=qTerms(q);
+ if(T.length){area(r,1,r,N,F==="std"?"비 고":"특 이 사 항",{h:"center",border:true,fill:G,font:{bold:true}});r++;T.forEach(s=>{area(r,1,r,N,"* "+s,{border:true});ws.getRow(r).height=20;r++;});}
+ qFoot(q).forEach(s=>{area(r,1,r,N,"* "+s);r++;});
+ const buf=await wb.xlsx.writeBuffer();
+ dl(new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}),`견적서_${String(q.client||"거래처").replace(/[\\/:*?"<>|]/g,"")}_${q.date||""}.xlsx`);}
 /* --- 주문 엑셀 --- */
 V.orders=()=>`<div class="grid2"><div class="panel" style="border-color:var(--ink)"><span class="tag">무료 · 회원가입 없음</span><h2 style="margin-top:10px">스마트스토어 생산계획 · 택배 자동화 엑셀</h2><p class="note">.xlsx · 71KB · 시트 7개</p><div class="row"><a class="btn p" href="https://gtmpahrfruujzwaddulf.supabase.co/storage/v1/object/public/public-files/smartstore-production-plan.xlsx?download=%EC%98%A4%EB%93%9C%EB%B3%BC_%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8A%A4%ED%86%A0%EC%96%B4_%EC%83%9D%EC%82%B0%EA%B3%84%ED%9A%8D_%ED%83%9D%EB%B0%B0%EC%9E%90%EB%8F%99%ED%99%94.xlsx">엑셀 파일 받기</a><a class="btn" href="https://blog.naver.com/odb_dessert/223710461172" target="_blank" rel="noopener">블로그에서 사진으로 보기</a></div></div>
  <div class="panel"><h2>옵션 관리코드 예시</h2><p class="note" style="margin:0 0 8px">제품명,맛,중량(g),수량 — 쉼표만, 띄어쓰기 없이</p><table><tr><td>바스크치즈케이크,플레인,700,1</td></tr><tr><td>르뱅,초코,85,6</td></tr><tr><td>기저귀,이쁜기저귀,블랙,1 <span class="tag">일반 상품</span></td></tr></table></div></div>
@@ -285,7 +407,8 @@ V.data=()=>{const C=D.company;const size=new Blob([JSON.stringify(D)]).size;
  <p class="warn">브라우저 기록(사이트 데이터)을 지우거나 다른 컴퓨터·브라우저에서 열면 보이지 않아요. 가끔 백업 파일을 받아 두세요.</p>
  <div class="row"><button class="btn p" data-act="export">백업 파일 받기 (.json)</button><button class="btn" data-act="import">백업 파일 불러오기</button><button class="btn x" data-act="reset">전체 지우기</button></div></div>
  <div class="panel"><h2>업소 정보 <span class="tag">라벨·견적서에 들어가요</span></h2><div class="fg">
- ${[["name","상호(업소명)"],["ceo","대표자"],["bizno","사업자번호"],["tel","연락처"]].map(([k,t])=>`<label class="f">${t}<input data-c="${k}" value="${esc(C[k])}"></label>`).join("")}</div>
+ ${[["name","상호(업소명)"],["ceo","대표자"],["bizno","사업자번호"],["tel","연락처"],["bizType","업태 (견적서)"],["bizItem","종목 (견적서)"],["manager","견적 담당자"]].map(([k,t])=>`<label class="f">${t}<input data-c="${k}" value="${esc(C[k])}"></label>`).join("")}</div>
+ <div style="margin-top:12px"><span style="font-size:12px;color:var(--muted)">도장 이미지 (견적서용 · 선택)</span><div class="row" style="margin-top:4px">${C.stamp?`<img src="${esc(C.stamp)}" alt="도장" style="width:56px;height:56px;object-fit:contain;border:1px solid var(--line);background:#fff">`:""}<button class="btn s" data-act="stamp">${C.stamp?"바꾸기":"도장 이미지 올리기"}</button>${C.stamp?`<button class="btn s x" data-act="delStamp">지우기</button>`:""}</div><p class="note" style="margin:6px 0 0">흰 배경이나 투명 배경 도장 사진을 올리면 견적서 대표자 이름 옆에 찍혀요.</p></div>
  <div class="fg" style="grid-template-columns:1fr;margin-top:10px">${[["address","소재지"],["foodType","식품유형"],["storage","보관방법"],["shelf","소비기한"]].map(([k,t])=>`<label class="f">${t}<input data-c="${k}" value="${esc(C[k])}"></label>`).join("")}</div></div></div>
  <p class="note">오드볼 냉동생지를 쓰시는 사장님들을 위해 오드볼 자체 ERP의 계산 방식을 그대로 옮긴 무료 도구예요. 필요한 기능이 있으면 <a href="./#contact">문의</a>로 알려 주세요.</p>`;};
 
@@ -301,7 +424,7 @@ document.addEventListener("input",e=>{const t=e.target,d=t.dataset;const val=t.t
  else if(d.sc){if(d.sc==="rid"){sel.scale=val;sel.scaleOpt=null;}else{sel.scaleOpt[d.sc]=val;}d.sc==="rid"||d.sc==="mode"?render():rerender();return;}
  else if(d.lb){if(d.lb==="rid"){sel.label=val;sel.labelOpt=null;render();return;}sel.labelOpt[d.lb]=val;rerender();return;}
  else if(d.q){const q=cur("quote");q[d.q]=d.q==="vatIn"?!!val:val;rerender();}
- else if(d.qi){cur("quote").items[+d.i][d.qi]=val;rerender();}
+ else if(d.qi){const q=cur("quote"),it=q.items[+d.i];it[d.qi]=val;if(d.qi==="name"&&!String(it.price??"").trim()){const h=pastItem(val,q.id);if(h){it.price=h.price;if(!String(it.spec||"").trim())it.spec=h.spec||"";}}rerender();}
  else if(d.c){D.company[d.c]=val;}
  else return; save();});
 document.addEventListener("change",e=>{if(e.target.dataset.m==="unit"||e.target.dataset.l==="mid")render();});
@@ -321,8 +444,12 @@ function act(a,el){const i=+el.dataset.i;
  case"toScale":sel.scale=sel.recipe;sel.scaleOpt=null;save();go("scale");return;
  case"toLabel":sel.label=sel.recipe;sel.labelOpt=null;save();go("label");return;
  case"printLabel":{const n=Math.max(1,Math.min(200,parseInt(sel.labelOpt.count)||1));const a=$("#lblArea");const one=a.innerHTML;a.innerHTML=one.repeat(n);document.body.className="p-label";setTimeout(()=>{print();a.innerHTML=one;document.body.className="";},50);return;}
- case"addQ":{const q={id:uid(),client:"",date:new Date().toISOString().slice(0,10),valid:"견적일로부터 30일",vatIn:false,items:[{name:"",spec:"",qty:1,price:""}],notes:""};D.quotes.unshift(q);sel.quote=q.id;break;}
- case"dupQ":{const q=JSON.parse(JSON.stringify(Q()));q.id=uid();q.date=new Date().toISOString().slice(0,10);D.quotes.unshift(q);sel.quote=q.id;break;}
+ case"addQ":{const last=D.quotes[0]||{};const ds=localISO(new Date());const q={id:uid(),form:last.form||"odb",client:"",clientManager:"",clientTel:"",date:ds,validDate:addDays(ds,30),no:nextNo(ds),vatIn:!!last.vatIn,items:[{name:"",spec:"",qty:1,price:"",note:""}],terms:last.terms??last.notes??""};D.quotes.unshift(q);sel.quote=q.id;break;}
+ case"dupQ":{const q=JSON.parse(JSON.stringify(Q()));const ds=localISO(new Date());q.id=uid();q.date=ds;q.validDate=addDays(ds,30);q.no=nextNo(ds);D.quotes.unshift(q);sel.quote=q.id;break;}
+ case"qform":Q().form=el.dataset.f;break;
+ case"xlsxQ":xlsxQuote(Q());return;
+ case"stamp":$("#stampFile").click();return;
+ case"delStamp":D.company.stamp="";break;
  case"delQ":if(!confirm("이 견적서를 삭제할까요?"))return;D.quotes=D.quotes.filter(q=>q.id!==sel.quote);sel.quote=null;break;
  case"addQi":Q().items.push({name:"",spec:"",qty:1,price:""});break;
  case"delQi":Q().items.splice(i,1);break;
@@ -336,6 +463,9 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(
  const s=e.target.closest("[data-sel]");if(s){sel[s.dataset.sel]=s.dataset.id;if(s.dataset.sel==="recipe"){}render();return;}
  const a=e.target.closest("[data-act]");if(a){e.preventDefault();act(a.dataset.act,a);}});
 $("#importFile").addEventListener("change",async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;try{const j=JSON.parse(await f.text());if(!j||!Array.isArray(j.materials)||!Array.isArray(j.recipes))throw 0;if(!confirm("지금 데이터를 백업 파일 내용으로 바꿀까요?"))return;D=Object.assign(blank(),j);D.company=Object.assign(blank().company,j.company);save();render();toast("불러왔어요");}catch(err){alert("오드볼 도구 백업 파일이 아니에요.");}});
+$("#stampFile").addEventListener("change",e=>{const f=e.target.files[0];e.target.value="";if(!f)return;const u=URL.createObjectURL(f);const img=new Image();
+ img.onload=()=>{const k=Math.min(1,240/Math.max(img.width,img.height));const c=document.createElement("canvas");c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);D.company.stamp=c.toDataURL("image/png");save();render();toast("도장 이미지를 넣었어요");};
+ img.onerror=()=>{URL.revokeObjectURL(u);alert("이미지 파일을 읽지 못했어요.");};img.src=u;});
 addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(h!==tab&&TABS.some(t=>t[0]===h)){tab=h;render();}});
 render();
 </script>
