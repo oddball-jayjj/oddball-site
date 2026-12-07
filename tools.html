@@ -370,8 +370,13 @@ function quoteEditor(q){const t=quoteTotals(q);const C=D.company;const F=q.form|
  <div class="row" style="margin-top:10px"><button class="btn s" data-act="addQi">+ 품목 추가</button><button class="btn s" data-act="fillPrice">레시피 권장가로 단가 채우기</button></div>
  <div class="kpi" style="margin-top:12px"><div><span>공급가액</span><b>${won(t.sup)}원</b></div><div><span>부가세</span><b>${won(t.vat)}원</b></div><div><span>합계</span><b>${won(t.total)}원</b></div></div>
  <label class="f" style="margin-top:12px">특이사항 (한 줄에 하나씩 · 다음 새 견적서에도 그대로 이어져요)<textarea data-q="terms" rows="4" placeholder="예) 50만 원 이상 무료배송&#10;단가 인상 시 별도 안내">${esc(q.terms)}</textarea></label></div>
- <div class="qwrap">${doc}</div><div class="row noprint" style="margin-top:12px"><button class="btn p" onclick="print()">인쇄 / PDF 저장</button><button class="btn" data-act="xlsxQ">엑셀로 받기</button><button class="btn" data-act="dupQ">복사</button><button class="btn x" data-act="delQ">삭제</button></div>`;}
+ <div class="qwrap">${doc}</div><div class="row noprint" style="margin-top:12px"><button class="btn p" onclick="print()">인쇄 / PDF 저장</button><button class="btn" data-act="pngQ">이미지로 받기</button><button class="btn" data-act="xlsxQ">엑셀로 받기</button><button class="btn" data-act="dupQ">복사</button><button class="btn x" data-act="delQ">삭제</button></div>`;}
 function dl(blob,name){const u=URL.createObjectURL(blob);const x=document.createElement("a");x.href=u;x.download=name;document.body.appendChild(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);}
+let h2P;const loadH2=()=>h2P||(h2P=new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js";s.onload=ok;s.onerror=()=>{h2P=null;no();};document.head.appendChild(s);}));
+async function pngQuote(q){const el=document.querySelector(".qwrap .qd");if(!el)return;toast("이미지 만드는 중…");try{await loadH2();}catch(e){alert("이미지 도구를 불러오지 못했어요. 인터넷 연결을 확인해 주세요.");return;}
+ try{const cv=await html2canvas(el,{scale:2,backgroundColor:"#ffffff",useCORS:true,windowWidth:Math.max(1024,el.scrollWidth+80)});
+ cv.toBlob(b=>{dl(b,`견적서_${String(q.client||"거래처").replace(/[\\/:*?"<>|]/g,"")}_${q.date||""}.png`);toast("이미지 저장 완료");},"image/png");}
+ catch(e){console.error(e);alert("이미지를 만들지 못했어요. 인쇄 / PDF 저장을 이용해 주세요.");}}
 let xlP;const loadXL=()=>xlP||(xlP=new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js";s.onload=ok;s.onerror=()=>{xlP=null;no();};document.head.appendChild(s);}));
 async function xlsxQuote(q){toast("엑셀 만드는 중…");try{await loadXL();}catch(e){alert("엑셀 도구를 불러오지 못했어요. 인터넷 연결을 확인해 주세요.");return;}
  const C=D.company,t=quoteTotals(q),F=q.form||"odb";
@@ -460,6 +465,7 @@ function act(a,el){const i=+el.dataset.i;
  case"dupQ":{const q=JSON.parse(JSON.stringify(Q()));const ds=localISO(new Date());q.id=uid();q.date=ds;q.validDate=addDays(ds,30);q.no=nextNo(ds);D.quotes.unshift(q);sel.quote=q.id;break;}
  case"qform":Q().form=el.dataset.f;break;
  case"xlsxQ":xlsxQuote(Q());return;
+ case"pngQ":pngQuote(Q());return;
  case"stamp":$("#stampFile").click();return;
  case"delStamp":D.company.stamp="";break;
  case"delQ":if(!confirm("이 견적서를 삭제할까요?"))return;D.quotes=D.quotes.filter(q=>q.id!==sel.quote);sel.quote=null;break;
