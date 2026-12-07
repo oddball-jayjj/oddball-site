@@ -79,7 +79,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .qd table{border-collapse:collapse;width:100%}
 .qd td,.qd th{border:1px solid #000;padding:5px 7px;color:#000;font-size:13px;vertical-align:middle;white-space:normal;text-align:left}
 .qd .c,.qd th{text-align:center}.qd .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.qd .b{font-weight:700}
-.qd .k{text-align:center;white-space:nowrap}.qd .ceo{position:relative}
+.qd .k{text-align:center;white-space:nowrap}.qd .ceo{position:relative;padding-right:48px}
 .qd .stamp{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:46px;height:46px;object-fit:contain;mix-blend-mode:multiply}
 .qd td.w{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.qd td.w span{float:left}
 .qd .qt{text-align:center;font-size:30px;letter-spacing:.5em;padding-left:.5em;margin:0 0 24px;font-weight:800}
@@ -140,7 +140,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 "use strict";
 /* ===== 저장 (이 컴퓨터 브라우저에만) ===== */
 const KEY="oddball-tools-v1";
-const blank=()=>({materials:[],recipes:[],quotes:[],company:{name:"",ceo:"",bizno:"",address:"",tel:"",bizType:"",bizItem:"",manager:"",stamp:"",foodType:"기타가공품(가열하여 섭취하는 식품)",storage:"-18도 이하 냉동보관(해동후 재냉동금지)",shelf:"제조일로부터 270일"},v:1});
+const blank=()=>({materials:[],recipes:[],quotes:[],company:{name:"",ceo:"",bizno:"",address:"",tel:"",bizType:"",bizItem:"",manager:"",stamp:"",bank:"",acct:"",holder:"",foodType:"기타가공품(가열하여 섭취하는 식품)",storage:"-18도 이하 냉동보관(해동후 재냉동금지)",shelf:"제조일로부터 270일"},v:1});
 let D;
 try{D=JSON.parse(localStorage.getItem(KEY))||blank();}catch(e){D=blank();}
 D=Object.assign(blank(),D);D.company=Object.assign(blank().company,D.company);
@@ -192,7 +192,7 @@ const GUIDE={
 recipe:[["재료부터 등록","'재료 관리' 탭에서 재료 이름·단위·구매 가격·구매 수량을 넣어요. 예) 버터 4.5kg 72,000원 → 단위 kg, 가격 72000, 수량 4.5. '예시 재료 넣기'로 연습해 볼 수 있어요."],["레시피 만들기","'+ 레시피 추가' → 이름과 '생산 개수'(이 배합으로 몇 개 나오는지)를 넣어요."],["재료 줄 채우기","재료를 고르고 사용량을 g(개 단위 재료는 개수)으로 넣어요. 금액과 비중 막대가 바로 계산돼요. 목록에 없는 재료는 '+ 새 재료 바로 만들기'."],["비용·마진 넣기","인건비·기타 비용은 배치(한 번 만들 때) 기준, 포장비는 1개 기준이에요. 목표 마진율을 넣으면 권장 판매가가 나와요."],["결과 보기","아래 칸에서 1개당 원가·1개 무게·권장 판매가를 확인해요. 권장 판매가 = 1개당 원가 ÷ (1 − 마진율), 부가세 별도."]],
 scale:[["레시피 고르기","원가계산에서 만든 레시피를 골라요."],["기준 정하기","'개수 × 1개 무게'(예: 40개 × 45g), '총 반죽량'(예: 5,000g), '배수'(예: 2.5배) 중 편한 걸 골라요."],["필요량 확인","재료별 필요량·비율(%)·재료비가 바로 바뀌어요. 비율은 반죽 전체에서 그 재료가 차지하는 무게 비율이에요."],["작업지시서 인쇄","'작업지시서 인쇄'를 누르면 표만 깔끔하게 인쇄돼요. 굽기 손실이 있으면 개수를 조금 넉넉히 잡으세요."]],
 label:[["재료 영양정보 넣기","'재료 관리'에서 재료마다 100g당 영양정보 10칸을 제품 포장지 표대로 옮겨 적어요. 알레르기·원산지·라벨 표기명도 넣을 수 있어요."],["업소 정보 넣기","'저장·백업' 탭에서 업소명·소재지·연락처·식품유형·보관방법·소비기한을 한 번만 넣어요."],["레시피 고르기","라벨 탭에서 레시피를 고르면 100g당 영양정보, 많이 들어간 순서의 원재료명, 알레르기가 자동으로 채워져요."],["내용량·제조일자","내용량은 레시피 1개 무게로 자동 입력되고, 바꿀 수 있어요. 제조일자는 '별도표기일까지'나 날짜를 적어요."],["인쇄","인쇄 매수를 넣고 '라벨 인쇄'. 100×80mm 라벨지 기준이에요. 영양정보가 빠진 재료가 있으면 빨간 글씨로 알려 드려요. 표시 의무 사항은 최종으로 꼭 확인해 주세요."]],
-quote:[["업소 정보 한 번만","'저장·백업'에 상호·대표자·사업자번호·주소·업태·종목·연락처와 도장 이미지를 넣어 두면 모든 견적서 공급자 칸에 자동으로 들어가요."],["양식 고르기","오드볼 양식(상품견적서) · 표준 견적서(공급가액·세액 분리) · 간단 견적서 중 골라요. 같은 내용으로 양식만 바꿔 볼 수 있어요."],["새 견적서","'+ 새 견적서' → 견적번호·견적일·유효기간(30일)이 자동으로 채워져요. 거래처와 단가 기준(부가세 별도/포함)만 골라요."],["품목 넣기","품목·규격·수량·단가를 넣어요. 예전 견적서에 쓴 품목 이름을 넣으면 규격·단가가 자동으로 채워지고, 레시피 이름과 같으면 '레시피 권장가로 단가 채우기'도 돼요."],["보내기","'인쇄 / PDF 저장'(인쇄 창에서 'PDF로 저장') 또는 '엑셀로 받기'. '복사'로 비슷한 견적을 빠르게 만들어요."]],
+quote:[["업소 정보 한 번만","'저장·백업'에 상호·대표자·사업자번호·주소·업태·종목·연락처·입금계좌와 도장 이미지를 넣어 두면 모든 견적서 공급자 칸에 자동으로 들어가요."],["양식 고르기","오드볼 양식(상품견적서) · 표준 견적서(공급가액·세액 분리) · 간단 견적서 중 골라요. 같은 내용으로 양식만 바꿔 볼 수 있어요."],["새 견적서","'+ 새 견적서' → 견적번호·견적일·유효기간(30일)이 자동으로 채워져요. 거래처와 단가 기준(부가세 별도/포함)만 골라요."],["품목 넣기","품목·규격·수량·단가를 넣어요. 예전 견적서에 쓴 품목 이름을 넣으면 규격·단가가 자동으로 채워지고, 레시피 이름과 같으면 '레시피 권장가로 단가 채우기'도 돼요."],["보내기","'인쇄 / PDF 저장'(인쇄 창에서 'PDF로 저장') 또는 '엑셀로 받기'. '복사'로 비슷한 견적을 빠르게 만들어요."]],
 orders:[["엑셀 받기","아래 '엑셀 파일 받기'로 내려받아요. 처음 한 번만 '고정정보입력' 시트에서 택배사·품목명·운임을 바꿔요."],["옵션 관리코드","스마트스토어 › 상품 수정 › 옵션 › 관리코드에 제품명,맛,중량,수량 형식으로 넣어요. (예: 르뱅,플레인,85,6)"],["주문 붙여넣기","스마트스토어 주문 조회에서 엑셀을 받아 '스마트스토어 정보 복붙' 시트 A2에 붙여넣어요. 다운로드 전 조회 항목은 초기화해 주세요."],["생산·포장","'제품생산용' 시트에서 종류별 총량을 보고 생산, '택배포장용'으로 포장 전 검토해요."],["송장·발송","'롯데택배 타입A' 시트를 일괄접수에 올리고, 송장번호를 '발송처리' 시트에 넣어 스토어 일괄 발송해요. 빨간 칸은 합포장이니 한 줄만 남겨요."]],
 materials:[["단가 넣는 법","구매한 그대로 적어요. 가격 ÷ 수량으로 1kg(1개)당 단가가 계산돼요. 레시피에는 g으로 넣으면 자동 환산돼요."],["개 단위 재료","티백·달걀처럼 개수로 쓰는 재료는 단위 '개'로 두고 1개 무게(g)를 적으면 라벨 계산에 반영돼요."],["영양정보","100g 기준 10칸. 포장지 표가 1회 제공량 기준이면 100g으로 환산해 적어요."]],
 data:[["자동 저장","입력하는 순간 이 컴퓨터 브라우저에 저장돼요. 서버로 보내지 않아요."],["백업","'백업 파일 받기'로 .json 파일을 받아 두세요. 다른 컴퓨터에서는 '백업 파일 불러오기'로 그대로 옮겨져요."],["주의","브라우저의 사이트 데이터를 지우거나 시크릿 창에서 쓰면 저장이 남지 않아요."]]};
@@ -304,7 +304,9 @@ function korWon(n){n=Math.round(Math.abs(n));if(!n)return "영";const K=["","일
 function qRows(q){return (q.items||[]).filter(i=>String(i.name||"").trim()||num(i.price)).map(i=>{const amt=Math.round(num(i.qty)*num(i.price));const sup=q.vatIn?Math.round(amt/1.1):amt;return {...i,amt,sup,tax:q.vatIn?amt-sup:Math.round(amt*0.1)};});}
 function quoteTotals(q){const R=qRows(q);const sup=R.reduce((a,r)=>a+r.sup,0),vat=R.reduce((a,r)=>a+r.tax,0);return {R,sup,vat,total:sup+vat,lines:R.reduce((a,r)=>a+r.amt,0)};}
 const qTerms=q=>String(q.terms||"").split("\n").map(s=>s.trim().replace(/^[*·\-]\s*/,"")).filter(Boolean);
-const qFoot=q=>[`부가세 ${q.vatIn?"포함":"별도"} 가격입니다.`].concat(validText(q)?[`본 견적서의 유효기간은 ${validText(q)}입니다.`]:[]);
+const acctText=q=>{const C=D.company;return q.showAcct!==false&&String(C.acct||"").trim()?`입금계좌: ${[C.bank,C.acct].filter(Boolean).join(" ")}${C.holder?` (예금주 ${C.holder})`:""}`:"";};
+const qFoot=q=>[`부가세 ${q.vatIn?"포함":"별도"} 가격입니다.`].concat(validText(q)?[`본 견적서의 유효기간은 ${validText(q)}입니다.`]:[]).concat(acctText(q)?[acctText(q)]:[]);
+const fEsc=s=>s.startsWith("입금계좌")?`<b>${esc(s)}</b>`:esc(s);
 const stampImg=C=>C.stamp?`<img class="stamp" src="${esc(C.stamp)}" alt="">`:"";
 const qtyTxt=v=>fmt(num(v),2);
 function formOdb(q,t,C){const R=t.R,pad=Math.max(0,15-R.length),T=qTerms(q);
@@ -322,7 +324,7 @@ function formOdb(q,t,C){const R=t.R,pad=Math.max(0,15-R.length),T=qTerms(q);
  ${`<tr><td></td><td></td><td></td><td></td><td class="w"><span>₩</span>-</td><td></td></tr>`.repeat(pad)}
  <tr class="tot"><td colspan="4">합 계</td><td class="w"><span>₩</span><b>${won(t.lines)}</b></td><td></td></tr></tbody></table>
  ${T.length?`<table class="qterm"><tr><th>특 이 사 항</th></tr>${T.map(s=>`<tr><td>* ${esc(s)}</td></tr>`).join("")}</table>`:""}
- <div class="qfoot">${qFoot(q).map(s=>`<p>* ${esc(s)}</p>`).join("")}</div></div>`;}
+ <div class="qfoot">${qFoot(q).map(s=>`<p>* ${fEsc(s)}</p>`).join("")}</div></div>`;}
 function formStd(q,t,C){const R=t.R,pad=Math.max(0,10-R.length),T=qTerms(q);
  return `<div class="qd std printarea"><h3 class="qt">견 적 서</h3>
  <div class="qmeta"><span>견적번호: ${esc(q.no)}</span><span>견적일자: ${kdate(q.date)}</span></div>
@@ -334,7 +336,7 @@ function formStd(q,t,C){const R=t.R,pad=Math.max(0,10-R.length),T=qTerms(q);
  ${R.map((r,i)=>`<tr><td class="c">${i+1}</td><td>${esc(r.name)}</td><td class="c">${esc(r.spec)}</td><td class="n">${qtyTxt(r.qty)}</td><td class="n">${won(q.vatIn?num(r.price)/1.1:num(r.price))}</td><td class="n">${won(r.sup)}</td><td class="n">${won(r.tax)}</td><td>${esc(r.note)}</td></tr>`).join("")}
  ${`<tr>${"<td></td>".repeat(8)}</tr>`.repeat(pad)}
  <tr class="tot"><td colspan="5" class="c">합 계</td><td class="n">${won(t.sup)}</td><td class="n">${won(t.vat)}</td><td></td></tr></tbody></table>
- <div class="qnote"><b>비고</b>${T.map(s=>`<p>· ${esc(s)}</p>`).join("")}${qFoot(q).map(s=>`<p>· ${esc(s)}</p>`).join("")}</div></div>`;}
+ <div class="qnote"><b>비고</b>${T.map(s=>`<p>· ${esc(s)}</p>`).join("")}${qFoot(q).map(s=>`<p>· ${fEsc(s)}</p>`).join("")}</div></div>`;}
 function formSimple(q,t,C){const T=qTerms(q);
  return `<div class="qd smp printarea"><div class="sh"><div><h3>견적서</h3><span class="en">QUOTATION</span></div>
  <div class="sfrom"><b>${esc(C.name)}</b>${stampImg(C)}<br>대표 ${esc(C.ceo)}${C.bizno?` · 사업자번호 ${esc(C.bizno)}`:""}<br>${esc(C.address)}<br>${esc(C.tel)}${C.manager?` · 담당 ${esc(C.manager)}`:""}</div></div>
@@ -342,13 +344,17 @@ function formSimple(q,t,C){const T=qTerms(q);
  <table class="qit"><thead><tr><th style="width:6%">No</th><th style="text-align:left">품목</th><th style="width:13%">규격</th><th class="n" style="width:9%">수량</th><th class="n" style="width:14%">단가</th><th class="n" style="width:16%">금액</th></tr></thead><tbody>
  ${t.R.map((r,i)=>`<tr><td class="c">${i+1}</td><td>${esc(r.name)}${r.note?` <small style="color:#666">(${esc(r.note)})</small>`:""}</td><td class="c">${esc(r.spec)}</td><td class="n">${qtyTxt(r.qty)}</td><td class="n">${won(num(r.price))}</td><td class="n">${won(r.amt)}</td></tr>`).join("")}</tbody></table>
  <div class="stot"><div><span>공급가액</span><b>${won(t.sup)}원</b></div><div><span>부가세</span><b>${won(t.vat)}원</b></div><div class="g"><span>합계</span><b>₩ ${won(t.total)}</b></div></div>
- <div class="snote">${T.map(s=>`<p>· ${esc(s)}</p>`).join("")}${qFoot(q).map(s=>`<p>· ${esc(s)}</p>`).join("")}</div></div>`;}
+ <div class="snote">${T.map(s=>`<p>· ${esc(s)}</p>`).join("")}${qFoot(q).map(s=>`<p>· ${fEsc(s)}</p>`).join("")}</div></div>`;}
 function pastItem(name,exceptId){const n=String(name||"").trim();if(!n)return null;for(const x of D.quotes){if(x.id===exceptId)continue;const it=(x.items||[]).find(i=>String(i.name||"").trim()===n&&num(i.price));if(it)return it;}return null;}
 function quoteEditor(q){const t=quoteTotals(q);const C=D.company;const F=q.form||"odb";
  const doc=F==="std"?formStd(q,t,C):F==="simple"?formSimple(q,t,C):formOdb(q,t,C);
  const names=[...new Set(D.quotes.flatMap(x=>(x.items||[]).map(i=>String(i.name||"").trim())).concat(D.recipes.map(r=>r.name)).filter(Boolean))];
  return `<div class="panel noprint"><div class="qforms">${QFORMS.map(([k,v])=>`<button class="btn s${k===F?" on":""}" data-act="qform" data-f="${k}">${v}</button>`).join("")}</div>
  ${!C.name||!C.bizno?`<p class="warn">내 업소 정보(상호·사업자번호 등)가 비어 있어요. <a href="#data" data-tab="data">저장·백업 탭</a>에서 한 번만 넣으면 모든 견적서에 자동으로 들어가요.</p>`:""}
+ <div class="row" style="margin-top:12px;gap:14px">
+  <span class="row" style="gap:6px">${C.stamp?`<img src="${esc(C.stamp)}" alt="도장" style="width:36px;height:36px;object-fit:contain;border:1px solid var(--line);background:#fff">`:""}<button class="btn s" data-act="stamp">${C.stamp?"도장 바꾸기":"도장 사진 올리기"}</button>${C.stamp?`<button class="btn s x" data-act="delStamp">도장 빼기</button>`:""}</span>
+  ${String(C.acct||"").trim()?`<label class="note" style="display:flex;gap:6px;align-items:center"><input type="checkbox" data-q="showAcct" ${q.showAcct!==false?"checked":""} style="width:auto"> 입금계좌 넣기 (${esc([C.bank,C.acct].filter(Boolean).join(" "))})</label>`:`<span class="note">입금계좌는 <a href="#data" data-tab="data">저장·백업 탭</a>에 넣으면 견적서에 들어가요.</span>`}
+ </div>
  <div class="fg" style="margin-top:12px"><label class="f">거래처(받는 분)<input data-q="client" value="${esc(q.client)}"></label><label class="f">거래처 담당자<input data-q="clientManager" value="${esc(q.clientManager)}" placeholder="선택"></label><label class="f">거래처 연락처<input data-q="clientTel" value="${esc(q.clientTel)}" placeholder="선택"></label>
  <label class="f">견적일<input type="date" data-q="date" value="${esc(q.date)}"></label><label class="f">유효기간(까지)<input type="date" data-q="validDate" value="${esc(q.validDate)}"></label><label class="f">견적번호<input data-q="no" value="${esc(q.no)}"></label>
  <label class="f">단가 기준<select data-q="vatIn"><option value="" ${q.vatIn?"":"selected"}>부가세 별도</option><option value="1" ${q.vatIn?"selected":""}>부가세 포함</option></select></label></div>
@@ -391,7 +397,7 @@ async function xlsxQuote(q){toast("엑셀 만드는 중…");try{await loadXL();
  else{area(r,1,r,4,"합      계",{h:"center",border:true,fill:"FFECECEC",font:{bold:true,size:12}});cell(r,5,t.lines,{h:"right",border:true,fmt:'"₩"#,##0',font:{bold:true}});cell(r,6,"",{border:true});ws.getRow(r).height=26;r++;}
  r++;const T=qTerms(q);
  if(T.length){area(r,1,r,N,F==="std"?"비 고":"특 이 사 항",{h:"center",border:true,fill:G,font:{bold:true}});r++;T.forEach(s=>{area(r,1,r,N,"* "+s,{border:true});ws.getRow(r).height=20;r++;});}
- qFoot(q).forEach(s=>{area(r,1,r,N,"* "+s);r++;});
+ qFoot(q).forEach(s=>{area(r,1,r,N,"* "+s,s.startsWith("입금계좌")?{font:{bold:true}}:{});r++;});
  const buf=await wb.xlsx.writeBuffer();
  dl(new Blob([buf],{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"}),`견적서_${String(q.client||"거래처").replace(/[\\/:*?"<>|]/g,"")}_${q.date||""}.xlsx`);}
 /* --- 주문 엑셀 --- */
@@ -407,7 +413,7 @@ V.data=()=>{const C=D.company;const size=new Blob([JSON.stringify(D)]).size;
  <p class="warn">브라우저 기록(사이트 데이터)을 지우거나 다른 컴퓨터·브라우저에서 열면 보이지 않아요. 가끔 백업 파일을 받아 두세요.</p>
  <div class="row"><button class="btn p" data-act="export">백업 파일 받기 (.json)</button><button class="btn" data-act="import">백업 파일 불러오기</button><button class="btn x" data-act="reset">전체 지우기</button></div></div>
  <div class="panel"><h2>업소 정보 <span class="tag">라벨·견적서에 들어가요</span></h2><div class="fg">
- ${[["name","상호(업소명)"],["ceo","대표자"],["bizno","사업자번호"],["tel","연락처"],["bizType","업태 (견적서)"],["bizItem","종목 (견적서)"],["manager","견적 담당자"]].map(([k,t])=>`<label class="f">${t}<input data-c="${k}" value="${esc(C[k])}"></label>`).join("")}</div>
+ ${[["name","상호(업소명)"],["ceo","대표자"],["bizno","사업자번호"],["tel","연락처"],["bizType","업태 (견적서)"],["bizItem","종목 (견적서)"],["manager","견적 담당자"],["bank","입금 은행 (견적서)"],["acct","계좌번호 (견적서)"],["holder","예금주 (견적서)"]].map(([k,t])=>`<label class="f">${t}<input data-c="${k}" value="${esc(C[k])}"></label>`).join("")}</div>
  <div style="margin-top:12px"><span style="font-size:12px;color:var(--muted)">도장 이미지 (견적서용 · 선택)</span><div class="row" style="margin-top:4px">${C.stamp?`<img src="${esc(C.stamp)}" alt="도장" style="width:56px;height:56px;object-fit:contain;border:1px solid var(--line);background:#fff">`:""}<button class="btn s" data-act="stamp">${C.stamp?"바꾸기":"도장 이미지 올리기"}</button>${C.stamp?`<button class="btn s x" data-act="delStamp">지우기</button>`:""}</div><p class="note" style="margin:6px 0 0">흰 배경이나 투명 배경 도장 사진을 올리면 견적서 대표자 이름 옆에 찍혀요.</p></div>
  <div class="fg" style="grid-template-columns:1fr;margin-top:10px">${[["address","소재지"],["foodType","식품유형"],["storage","보관방법"],["shelf","소비기한"]].map(([k,t])=>`<label class="f">${t}<input data-c="${k}" value="${esc(C[k])}"></label>`).join("")}</div></div></div>
  <p class="note">오드볼 냉동생지를 쓰시는 사장님들을 위해 오드볼 자체 ERP의 계산 방식을 그대로 옮긴 무료 도구예요. 필요한 기능이 있으면 <a href="./#contact">문의</a>로 알려 주세요.</p>`;};
