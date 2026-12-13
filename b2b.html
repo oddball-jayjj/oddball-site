@@ -244,7 +244,9 @@ const CONFIG = {
   SUPABASE_URL: "https://gtmpahrfruujzwaddulf.supabase.co",
   SUPABASE_KEY: "sb_publishable_ZIW91D3Fq6EbM8YTYenYVw_kQHWRrkZ",   // 공개용 키 (기록 추가만 가능)
   /* 네이버공통키(검색광고 > 도구 > 프리미엄 로그 분석 > 서비스 사용 현황, 예 "s_xxxx"). 넣으면 방문·신청 전환이 켜집니다. 비어 있으면 동작하지 않습니다. */
-  NAVER_WA: "s_14ae3b6c04e40"
+  NAVER_WA: "s_14ae3b6c04e40",
+  /* 메타(인스타·페이스북) 픽셀 ID. 광고 계정 "오드볼광고"의 픽셀 "오드볼 홈페이지". 비어 있으면 동작하지 않습니다. */
+  META_PIXEL: "1134656906106095"
 };
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -283,6 +285,14 @@ if(CONFIG.NAVER_WA){
   document.head.appendChild(s);
 }
 function naverConversion(){ try{ if(naverReady && window.wcs){ wcs.trans({type: new URLSearchParams(location.search).has("conv_test") ? "test_lead" : "lead"}); } }catch(e){} }
+
+/* 메타 픽셀 (META_PIXEL 값이 있을 때만). 공식 기본 코드: 방문 PageView, 신청 완료 시 Lead. ?conv_test 이면 Lead 대신 TestLead(맞춤 이벤트)로 보냄. */
+if(CONFIG.META_PIXEL){
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq("init",CONFIG.META_PIXEL);
+  fbq("track","PageView");
+}
+function metaConversion(){ try{ if(window.fbq && CONFIG.META_PIXEL){ if(new URLSearchParams(location.search).has("conv_test")) fbq("trackCustom","TestLead"); else fbq("track","Lead"); } }catch(e){} }
 
 /* 하단 고정 버튼: 양식이 보이면 숨김 */
 if("IntersectionObserver" in window){
@@ -341,6 +351,7 @@ $("#regForm").addEventListener("submit",async e=>{
     if(res.ok && j.ok){
       track("registration",{ok:true,page:"b2b",...AD});
       naverConversion();
+      metaConversion();
       const bizD=v("biz").replace(/\D/g,"");
       $("#regPanel").innerHTML=`<div class="done" tabindex="-1" id="regDone"><p class="eyebrow">Registered</p><h2>등록 신청이 접수됐어요</h2>
         <p>안녕하세요, 주식회사 오드볼입니다.<br><b>${esc(v("company"))}</b> 거래처 등록을 진행하고 있어요.</p>
